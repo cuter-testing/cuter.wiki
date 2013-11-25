@@ -1,1 +1,1 @@
-Welcome to the conc-test wiki!
+Welcome to the CutEr wiki!
