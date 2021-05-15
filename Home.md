@@ -4,6 +4,8 @@ Welcome to the CutEr wiki!
 
 This section is intended to help developers.
 
+- [Debugging](debugging)
+
 #### Some small tips
 
 - You can run a specific functional test using its cardinal number.
